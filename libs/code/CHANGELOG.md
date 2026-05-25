@@ -1,5 +1,12 @@
 # Deep Agents Code Changelog
 
+## [0.1.5](https://github.com/langchain-ai/deepagents/compare/deepagents-code==0.1.4...deepagents-code==0.1.5) (2026-05-25)
+
+
+### Features
+
+* **code:** add macOS keyboard shortcuts for line navigation ([#3575](https://github.com/langchain-ai/deepagents/issues/3575)) ([2a3031d](https://github.com/langchain-ai/deepagents/commit/2a3031d7846572f91face567ffdd8976b9dda64d))
+
 ## [0.1.4](https://github.com/langchain-ai/deepagents/compare/deepagents-code==0.1.3...deepagents-code==0.1.4) (2026-05-23)
 
 ### Features
